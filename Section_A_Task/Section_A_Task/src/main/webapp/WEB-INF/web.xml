@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+<!--    <display-name>Section A - doGet Tasks</display-name>-->
+
+<!--    &lt;!&ndash; ==================== Task 1: Name and Email ==================== &ndash;&gt;-->
+<!--    <servlet>-->
+<!--        <servlet-name>NameEmailServlet</servlet-name>-->
+<!--        <servlet-class>NameEmailServlet</servlet-class>-->
+<!--    </servlet>-->
+<!--    <servlet-mapping>-->
+<!--        <servlet-name>NameEmailServlet</servlet-name>-->
+<!--        <url-pattern>/NameEmailServlet</url-pattern>-->
+<!--    </servlet-mapping>-->
+
+<!--    &lt;!&ndash; ==================== Task 2: Calculator (Addition) ==================== &ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>AddServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-class>AddServlet</servlet-class>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet-mapping>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>AddServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <url-pattern>/AddServlet</url-pattern>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet-mapping>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    &lt;!&ndash; ==================== Task 3: Celsius to Fahrenheit ==================== &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>TempServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-class>TempServlet</servlet-class>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet-mapping>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>TempServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <url-pattern>/TempServlet</url-pattern>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet-mapping>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    &lt;!&ndash; ==================== Task 4: Student Details ==================== &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>StudentServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-class>StudentServlet</servlet-class>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet-mapping>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>StudentServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <url-pattern>/StudentServlet</url-pattern>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet-mapping>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    &lt;!&ndash; ==================== Task 5: Greater Number ==================== &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>GreaterNumServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-class>GreaterNumServlet</servlet-class>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet-mapping>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>GreaterNumServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <url-pattern>/GreaterNumServlet</url-pattern>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet-mapping>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    &lt;!&ndash; ==================== Task 6: Simple Interest ==================== &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>SimpleInterestServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-class>SimpleInterestServlet</servlet-class>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet-mapping>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>SimpleInterestServlet</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <url-pattern>/SimpleInterestServlet</url-pattern>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet-mapping>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    &lt;!&ndash; ==================== Task 7: Hidden Field ==================== &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>Hidden</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-class>Hidden</servlet-class>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet-mapping>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>Hidden</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <url-pattern>/Hidden</url-pattern>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet-mapping>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    &lt;!&ndash; ==================== Task 8: Dropdown ==================== &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>Drop</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-class>Drop</servlet-class>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet-mapping>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>Drop</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <url-pattern>/Drop</url-pattern>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet-mapping>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    &lt;!&ndash; ==================== Task 9: Checkbox (Skills) ==================== &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>Check</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-class>Check</servlet-class>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet-mapping>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>Check</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <url-pattern>/Check</url-pattern>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet-mapping>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    &lt;!&ndash; ==================== Task 10: HTTP Method ==================== &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>Method</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-class>Method</servlet-class>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet>&ndash;&gt;-->
+<!--&lt;!&ndash;    <servlet-mapping>&ndash;&gt;-->
+<!--&lt;!&ndash;        <servlet-name>Method</servlet-name>&ndash;&gt;-->
+<!--&lt;!&ndash;        <url-pattern>/Method</url-pattern>&ndash;&gt;-->
+<!--&lt;!&ndash;    </servlet-mapping>&ndash;&gt;-->
+
+</web-app>
